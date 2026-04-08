@@ -1,0 +1,21 @@
+# Maven
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Build
+bin/
+.gradle/
+
+# OS
+.env
+.env.local
